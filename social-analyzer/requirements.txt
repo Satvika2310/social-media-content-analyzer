@@ -1,0 +1,9 @@
+
+streamlit
+pymupdf
+pytesseract
+pillow
+opencv-python
+vaderSentiment
+emoji
+pandas
